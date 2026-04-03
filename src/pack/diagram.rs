@@ -296,7 +296,7 @@ impl Diagram {
   pub(super) fn render(&self) -> String {
     let mut out = String::new();
     out.push_str(CODE_FENCE);
-    out.push_str("no_run\n");
+    out.push_str("text\n");
     let labels = self.plan_labels();
     for row_idx in 0..self.rows.len() {
       self.render_row(&mut out, row_idx, &labels);
